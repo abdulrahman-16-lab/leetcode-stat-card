@@ -16,6 +16,7 @@
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
@@ -33,6 +34,7 @@
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Stack
 |  |
@@ -97,6 +99,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
