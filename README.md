@@ -12,6 +12,7 @@
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
 ## Dynamic Programming
 |  |
@@ -50,6 +51,7 @@
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0206-reverse-linked-list](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0206-reverse-linked-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Recursion
 |  |
 | ------- |
@@ -88,10 +90,12 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
 |  |
 | ------- |
@@ -117,4 +121,16 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0014-longest-common-prefix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
