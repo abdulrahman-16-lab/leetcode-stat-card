@@ -13,6 +13,7 @@
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
@@ -138,6 +139,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -168,13 +170,16 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1971-find-if-path-exists-in-graph) |
 ## Shortest Path
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
