@@ -111,6 +111,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0543-diameter-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
@@ -135,6 +137,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -164,5 +167,14 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1971-find-if-path-exists-in-graph) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
