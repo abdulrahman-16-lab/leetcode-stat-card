@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -95,11 +97,13 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Depth-First Search
 |  |
@@ -124,6 +128,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -133,4 +138,16 @@
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
