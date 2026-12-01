@@ -74,6 +74,7 @@
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0226-invert-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -83,6 +84,7 @@
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0226-invert-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0543-diameter-of-binary-tree) |
 ## Number Theory
 |  |
@@ -120,6 +122,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0207-course-schedule) |
+| [0226-invert-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
@@ -133,6 +136,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0207-course-schedule) |
+| [0226-invert-binary-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
