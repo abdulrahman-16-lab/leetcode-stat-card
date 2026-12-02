@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
+| [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
@@ -34,6 +35,7 @@
 | [0014-longest-common-prefix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
