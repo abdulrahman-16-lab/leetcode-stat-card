@@ -76,6 +76,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0050-powx-n) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0044-wildcard-matching) |
+| [0050-powx-n](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0206-reverse-linked-list) |
 ## Divide and Conquer
 |  |
