@@ -13,6 +13,7 @@
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+| [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -46,6 +47,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -124,6 +126,7 @@
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+| [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -246,4 +249,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
