@@ -51,6 +51,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0420-strong-password-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -75,6 +76,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0420-strong-password-checker](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Linked List
@@ -211,6 +213,7 @@
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
