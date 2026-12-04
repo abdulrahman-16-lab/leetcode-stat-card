@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0014-longest-common-prefix) |
+| [0040-combination-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
@@ -280,6 +281,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0046-permutations) |
 | [0113-path-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0113-path-sum-ii) |
 ## Two Pointers
