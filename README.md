@@ -17,6 +17,7 @@
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
@@ -55,6 +56,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -129,6 +131,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0682-baseball-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
