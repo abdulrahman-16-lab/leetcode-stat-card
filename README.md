@@ -57,6 +57,7 @@
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -285,6 +286,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
+| [3884-first-matching-character-from-both-ends](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
