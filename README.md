@@ -11,6 +11,7 @@
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0130-surrounded-regions) |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 | [0200-number-of-islands](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
 | [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
@@ -46,6 +48,7 @@
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
@@ -139,6 +142,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
@@ -197,6 +201,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -297,4 +302,12 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0724-find-pivot-index) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
