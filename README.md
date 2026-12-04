@@ -74,6 +74,7 @@
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0206-reverse-linked-list) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Recursion
@@ -132,6 +133,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
@@ -197,6 +199,7 @@
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Ordered Set
 |  |
@@ -276,4 +279,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
