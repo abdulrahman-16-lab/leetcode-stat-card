@@ -14,6 +14,7 @@
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
@@ -31,6 +32,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
 | [0213-house-robber-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
 ## String
@@ -263,8 +265,13 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
