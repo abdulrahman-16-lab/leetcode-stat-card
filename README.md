@@ -48,6 +48,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
 | [0132-palindrome-partitioning-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
@@ -72,6 +73,7 @@
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0043-multiply-strings) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
@@ -139,6 +141,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0043-multiply-strings) |
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0682-baseball-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
