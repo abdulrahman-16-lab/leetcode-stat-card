@@ -18,6 +18,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -289,4 +290,8 @@
 | ------- |
 | [0146-lru-cache](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0355-design-twitter) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
