@@ -31,6 +31,7 @@
 | [1514-path-with-maximum-probability](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1514-path-with-maximum-probability) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3693-climbing-stairs-ii) |
 ## Dynamic Programming
@@ -83,6 +84,7 @@
 | [0412-fizz-buzz](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/1447-simplified-fractions) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
