@@ -10,6 +10,7 @@
 | [0040-combination-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0051-n-queens) |
 | [0120-triangle](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
@@ -295,6 +296,7 @@
 | ------- |
 | [0040-combination-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0113-path-sum-ii) |
 ## Two Pointers
 |  |
@@ -339,4 +341,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0139-word-break) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/abdulrahman-16-lab/leetcode-stat-card/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
